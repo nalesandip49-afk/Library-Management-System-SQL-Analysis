@@ -236,6 +236,9 @@ LIMIT 1;
 
 -- Q20. Create a complete library borrowing summary.
 -- Active members
+-- Total Books borrowed
+-- Currently borrowed
+-- Returned books
 SELECT
     COUNT(DISTINCT member_id) AS active_members,
     COUNT(DISTINCT borrowing_id) AS total_borrowings,
@@ -248,6 +251,3 @@ SELECT
     END) AS returned_borrowed
 FROM borrowings;
 
--- Total Books borrowed
--- Currently borrowed
--- Returned books
